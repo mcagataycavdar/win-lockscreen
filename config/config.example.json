@@ -1,0 +1,45 @@
+// Copy to %USERPROFILE%\.win-lockscreen\config.json (install.ps1 does this for you).
+// Comments and trailing commas are allowed.
+{
+  // How often the lock screen image and the widget refresh, in seconds (minimum 15).
+  "refreshSeconds": 120,
+
+  // Timeout for each ping / agent request.
+  "timeoutMilliseconds": 2000,
+
+  "hosts": [
+    {
+      "name": "EliteDesk",
+      "address": "192.168.1.10",
+      "role": "Proxmox",
+      "agentPort": 9123,       // set to 0 to only ping (no CPU / RAM / disk)
+      "agentToken": null       // same value as --token in agent/install.sh, or null
+    }
+
+    // Add more machines the same way, for example:
+    // { "name": "Raspberry Pi", "address": "192.168.1.20", "role": "Docker" }
+  ],
+
+  "lockScreen": {
+    // Your own wallpaper. Leave null for the built-in dark gradient.
+    // Example: "C:\\Users\\you\\Pictures\\wallpaper.jpg"  (note the double backslashes)
+    "backgroundImage": null,
+
+    // Image size. Set it to your screen resolution for the sharpest result.
+    "width": 2560,
+    "height": 1440,
+
+    // TopLeft, TopRight, BottomLeft, BottomRight, Left or Right.
+    // Windows draws its clock at the top center, so Right / Left look best.
+    "position": "Right",
+
+    // Card size. 1.0 is tuned for 1440p; try 0.75 for 1080p, 1.5 for 4K.
+    "scale": 1.0,
+
+    "accent": "#5EEAD4",
+    "title": "Homelab",
+
+    // Darkens your wallpaper so the card stays readable (0 = off, 1 = black).
+    "dim": 0.25
+  }
+}

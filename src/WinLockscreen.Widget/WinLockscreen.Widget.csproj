@@ -1,0 +1,50 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Windows widget provider (Win + W board, and the lock screen on Windows builds that
+    allow third-party lock screen widgets).
+
+    Widget providers must be packaged (MSIX) because Windows discovers them through the
+    package manifest. This is a "single-project MSIX": Visual Studio builds, packages and
+    registers it when you press F5 (Developer Mode must be on).
+  -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows10.0.22621.0</TargetFramework>
+    <TargetPlatformMinVersion>10.0.19041.0</TargetPlatformMinVersion>
+    <SupportedOSPlatformVersion>10.0.19041.0</SupportedOSPlatformVersion>
+    <RuntimeIdentifiers>win-x64;win-arm64</RuntimeIdentifiers>
+    <Platforms>x64;ARM64</Platforms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>WinLockscreen.Widget</AssemblyName>
+    <RootNamespace>WinLockscreen.Widget</RootNamespace>
+
+    <EnableMsixTooling>true</EnableMsixTooling>
+    <WindowsPackageType>MSIX</WindowsPackageType>
+    <UseWinUI>false</UseWinUI>
+    <AppxPackageSigningEnabled>false</AppxPackageSigningEnabled>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- If restore fails because these versions are gone, update them in NuGet Package Manager. -->
+    <PackageReference Include="Microsoft.WindowsAppSDK" Version="1.7.250310001" />
+    <PackageReference Include="Microsoft.Windows.SDK.BuildTools" Version="10.0.26100.1742" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\WinLockscreen.Core\WinLockscreen.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Assets\*.png" />
+    <Content Include="ProviderAssets\*.png" />
+  </ItemGroup>
+
+  <!-- Lets Visual Studio show the "Deploy / Package" options for this project. -->
+  <ItemGroup>
+    <ProjectCapability Include="Msix" />
+  </ItemGroup>
+
+</Project>

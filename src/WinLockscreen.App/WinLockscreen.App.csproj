@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Background app that draws the status card and sets it as the Windows lock screen image.
+    WinExe = no console window. WPF is only used as a drawing engine (no windows are shown).
+    The Windows 10 SDK target gives access to the WinRT lock screen APIs from a normal desktop app.
+  -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+    <SupportedOSPlatformVersion>10.0.19041.0</SupportedOSPlatformVersion>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>WinLockscreen</AssemblyName>
+    <RootNamespace>WinLockscreen.App</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\WinLockscreen.Core\WinLockscreen.Core.csproj" />
+  </ItemGroup>
+
+</Project>

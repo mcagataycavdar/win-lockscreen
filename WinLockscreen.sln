@@ -1,0 +1,70 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{A127ECFC-30E9-4646-A037-D6DA5CC83C9B}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WinLockscreen.Core", "src\WinLockscreen.Core\WinLockscreen.Core.csproj", "{8D8DE099-4394-461F-A32E-718A92DC7BD5}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WinLockscreen.Cli", "src\WinLockscreen.Cli\WinLockscreen.Cli.csproj", "{AE7373DA-8216-4948-8B1F-2BE0C7C71A37}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WinLockscreen.App", "src\WinLockscreen.App\WinLockscreen.App.csproj", "{18212971-1568-47A8-B693-34EB49D4DFB6}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WinLockscreen.Widget", "src\WinLockscreen.Widget\WinLockscreen.Widget.csproj", "{E6CB9E83-536B-466D-B734-62BF353ED91B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|ARM64 = Debug|ARM64
+		Release|x64 = Release|x64
+		Release|ARM64 = Release|ARM64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8D8DE099-4394-461F-A32E-718A92DC7BD5}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{8D8DE099-4394-461F-A32E-718A92DC7BD5}.Debug|x64.Build.0 = Debug|Any CPU
+		{8D8DE099-4394-461F-A32E-718A92DC7BD5}.Debug|ARM64.ActiveCfg = Debug|Any CPU
+		{8D8DE099-4394-461F-A32E-718A92DC7BD5}.Debug|ARM64.Build.0 = Debug|Any CPU
+		{8D8DE099-4394-461F-A32E-718A92DC7BD5}.Release|x64.ActiveCfg = Release|Any CPU
+		{8D8DE099-4394-461F-A32E-718A92DC7BD5}.Release|x64.Build.0 = Release|Any CPU
+		{8D8DE099-4394-461F-A32E-718A92DC7BD5}.Release|ARM64.ActiveCfg = Release|Any CPU
+		{8D8DE099-4394-461F-A32E-718A92DC7BD5}.Release|ARM64.Build.0 = Release|Any CPU
+		{AE7373DA-8216-4948-8B1F-2BE0C7C71A37}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{AE7373DA-8216-4948-8B1F-2BE0C7C71A37}.Debug|x64.Build.0 = Debug|Any CPU
+		{AE7373DA-8216-4948-8B1F-2BE0C7C71A37}.Debug|ARM64.ActiveCfg = Debug|Any CPU
+		{AE7373DA-8216-4948-8B1F-2BE0C7C71A37}.Debug|ARM64.Build.0 = Debug|Any CPU
+		{AE7373DA-8216-4948-8B1F-2BE0C7C71A37}.Release|x64.ActiveCfg = Release|Any CPU
+		{AE7373DA-8216-4948-8B1F-2BE0C7C71A37}.Release|x64.Build.0 = Release|Any CPU
+		{AE7373DA-8216-4948-8B1F-2BE0C7C71A37}.Release|ARM64.ActiveCfg = Release|Any CPU
+		{AE7373DA-8216-4948-8B1F-2BE0C7C71A37}.Release|ARM64.Build.0 = Release|Any CPU
+		{18212971-1568-47A8-B693-34EB49D4DFB6}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{18212971-1568-47A8-B693-34EB49D4DFB6}.Debug|x64.Build.0 = Debug|Any CPU
+		{18212971-1568-47A8-B693-34EB49D4DFB6}.Debug|ARM64.ActiveCfg = Debug|Any CPU
+		{18212971-1568-47A8-B693-34EB49D4DFB6}.Debug|ARM64.Build.0 = Debug|Any CPU
+		{18212971-1568-47A8-B693-34EB49D4DFB6}.Release|x64.ActiveCfg = Release|Any CPU
+		{18212971-1568-47A8-B693-34EB49D4DFB6}.Release|x64.Build.0 = Release|Any CPU
+		{18212971-1568-47A8-B693-34EB49D4DFB6}.Release|ARM64.ActiveCfg = Release|Any CPU
+		{18212971-1568-47A8-B693-34EB49D4DFB6}.Release|ARM64.Build.0 = Release|Any CPU
+		{E6CB9E83-536B-466D-B734-62BF353ED91B}.Debug|x64.ActiveCfg = Debug|x64
+		{E6CB9E83-536B-466D-B734-62BF353ED91B}.Debug|x64.Build.0 = Debug|x64
+		{E6CB9E83-536B-466D-B734-62BF353ED91B}.Debug|x64.Deploy.0 = Debug|x64
+		{E6CB9E83-536B-466D-B734-62BF353ED91B}.Debug|ARM64.ActiveCfg = Debug|ARM64
+		{E6CB9E83-536B-466D-B734-62BF353ED91B}.Debug|ARM64.Build.0 = Debug|ARM64
+		{E6CB9E83-536B-466D-B734-62BF353ED91B}.Debug|ARM64.Deploy.0 = Debug|ARM64
+		{E6CB9E83-536B-466D-B734-62BF353ED91B}.Release|x64.ActiveCfg = Release|x64
+		{E6CB9E83-536B-466D-B734-62BF353ED91B}.Release|x64.Build.0 = Release|x64
+		{E6CB9E83-536B-466D-B734-62BF353ED91B}.Release|x64.Deploy.0 = Release|x64
+		{E6CB9E83-536B-466D-B734-62BF353ED91B}.Release|ARM64.ActiveCfg = Release|ARM64
+		{E6CB9E83-536B-466D-B734-62BF353ED91B}.Release|ARM64.Build.0 = Release|ARM64
+		{E6CB9E83-536B-466D-B734-62BF353ED91B}.Release|ARM64.Deploy.0 = Release|ARM64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{8D8DE099-4394-461F-A32E-718A92DC7BD5} = {A127ECFC-30E9-4646-A037-D6DA5CC83C9B}
+		{AE7373DA-8216-4948-8B1F-2BE0C7C71A37} = {A127ECFC-30E9-4646-A037-D6DA5CC83C9B}
+		{18212971-1568-47A8-B693-34EB49D4DFB6} = {A127ECFC-30E9-4646-A037-D6DA5CC83C9B}
+		{E6CB9E83-536B-466D-B734-62BF353ED91B} = {A127ECFC-30E9-4646-A037-D6DA5CC83C9B}
+	EndGlobalSection
+EndGlobal
