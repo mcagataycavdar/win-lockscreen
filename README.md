@@ -12,7 +12,7 @@
 <p align="center">
   <img src="docs/images/lockscreen-preview.jpg" width="820" alt="Windows lock screen with a homelab status card on the right">
   <br>
-  <sub>Design preview. The clock and date are drawn by Windows; the card on the right is win-lockscreen.</sub>
+  <sub>Actual output on a 3440×1440 monitor (<code>WinLockscreen.exe --preview</code>). Windows draws its own clock and date on top.</sub>
 </p>
 
 ---
